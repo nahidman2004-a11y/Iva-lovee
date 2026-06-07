@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Iva ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    background:#ffb6c1;
+    font-family:Arial;
+    margin-top:120px;
+}
+
+h1{
+    font-size:35px;
+}
+
+button{
+    padding:12px 30px;
+    font-size:20px;
+    margin:10px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Will you forever be mine? ❤️</h1>
+
+<h2>Iva 💖</h2>
+
+<button onclick="love()">Yes ❤️</button>
+
+<button id="noBtn"
+ontouchstart="moveNo()"
+onclick="moveNo()">No 😅</button>
+
+<script>
+function love(){
+    document.body.innerHTML =
+    "<h1>Yay! ❤️</h1><h2>I Love You Iva 💖</h2>";
+}
+
+function moveNo(){
+    let btn = document.getElementById("noBtn");
+
+    btn.style.position = "fixed";
+    btn.style.left = Math.random()*80 + "vw";
+    btn.style.top = Math.random()*80 + "vh";
+}
+</script>
+
+</body>
+</html>
